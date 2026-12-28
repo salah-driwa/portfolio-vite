@@ -15,7 +15,7 @@ const App = () => {
   const routing = useRoutes(routes);
   const Spinner = () => {
     return (
-      <div className="h-screen flex flex-col gap-5 justify-center items-center"> {/* Added flex to center it */}
+      <div className="h-screen flex flex-col gap-5 justify-center items-center"> 
         <motion.div
           className="w-16 h-16 border-4 flex justify-center items-center border-t-primary border-solid rounded-full animate-spin"
           initial={{ rotate: 0 }}

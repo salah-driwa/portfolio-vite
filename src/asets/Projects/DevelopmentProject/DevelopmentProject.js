@@ -1,16 +1,29 @@
-import img1 from "./images/img1.jpg"
-import img2 from './images/cinemaPlus.jpg'
-import img3 from './images/game store.jpg'
-import img4 from './images/leagueoflegendclient.jpg'; // Replace 'your-image4.jpg' with the actual image file name
-import img5 from './images/3dcarimg.jpg'; // Add the images accordingly
-import img6 from './images/discordclone.jpg'; // Replace 'your-image4.jpg' with the actual image file name
-import img7 from './images/dashboard1.jpg'; // Add the images accordingly
-import img8 from './images/dashboard2.jpg'; // Replace 'your-image4.jpg' with the actual image file name
-import img9 from './images/healthdashboard.jpg'; // Add the images accordingly
-import img10 from './images/spotifyclone.jpg'; // Replace 'your-image4.jpg' with the actual image file name
-import img11 from './images/watchanime.jpg'; // Add the images accordingly
-import img12 from './images/interactive charater form.jpg'; // Add the images accordingly
-import img14 from './images/shoes-site.jpg'; // Add the images accordingly
+import iconChampions from '../../icons/projects/champions.svg';
+import iconCharacter from '../../icons/projects/character.svg';
+import iconCar from '../../icons/projects/car.svg';
+import iconShoes from '../../icons/projects/shoes.svg';
+import iconNetflix from '../../icons/projects/netflix.svg';
+import iconDiscord from '../../icons/projects/discord.svg';
+import iconGameStore from '../../icons/projects/game-store.svg';
+import iconInvoice from '../../icons/projects/invoice.svg';
+import iconStore from '../../icons/projects/store.svg';
+import iconHealth from '../../icons/projects/health.svg';
+import iconTravel from '../../icons/projects/travel.svg';
+import iconStreaming from '../../icons/projects/streaming.svg';
+import iconMusic from '../../icons/projects/music.svg';
+import img1 from "./images/img1.webp"
+import img2 from './images/cinemaPlus.webp'
+import img3 from './images/game store.webp'
+import img4 from './images/leagueoflegendclient.webp'; // Replace 'your-image4.jpg' with the actual image file name
+import img5 from './images/3dcarimg.webp'; // Add the images accordingly
+import img6 from './images/discordclone.webp'; // Replace 'your-image4.jpg' with the actual image file name
+import img7 from './images/dashboard1.webp'; // Add the images accordingly
+import img8 from './images/dashboard2.webp'; // Replace 'your-image4.jpg' with the actual image file name
+import img9 from './images/healthdashboard.webp'; // Add the images accordingly
+import img10 from './images/spotifyclone.webp'; // Replace 'your-image4.jpg' with the actual image file name
+import img11 from './images/watchanime.webp'; // Add the images accordingly
+import img12 from './images/interactive charater form.webp'; // Add the images accordingly
+import img14 from './images/shoes-site.webp'; // Add the images accordingly
 
 import vd1 from "../../../assets/video/League of legend  client clone Small.mp4"
 import vd2 from "../../../assets/video/CarStore.mp4"
@@ -32,7 +45,7 @@ const DevelopmentProject = [
     description: "A sleek dashboard for managing and discovering music, with playlists and user preferences integrated.",
     link: "https://leagueoflegend-client.netlify.app",
     img: img4,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico",
+    icon: iconChampions,
     url: vd1,
   },
   {
@@ -41,7 +54,7 @@ const DevelopmentProject = [
     description: "Transforming ordinary interactions into extraordinary experiences with Rive animations.",
     link: "https://truedarkanimations.netlify.app",
     img: img12,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico",
+    icon: iconCharacter,
     url: vd12,
   },
   {
@@ -53,7 +66,7 @@ const DevelopmentProject = [
     icons: [7, 8, 6, 5],
     img: [img5],
     url: vd2,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconCar
   },
   {
     id: 20,
@@ -65,7 +78,7 @@ const DevelopmentProject = [
     link: "https://shoeswebsitehb.netlify.app/",
     icons: [7, 8, 6, 5],
     url: vd13,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconShoes
   },
   
   {
@@ -77,7 +90,7 @@ const DevelopmentProject = [
     link: "https://cinemaplus1.netlify.app/",
     icons: [7, 8, 6, 5],
     url: vd3,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconNetflix
   },
   {
     id: 7,
@@ -86,7 +99,7 @@ const DevelopmentProject = [
     link: "https://discord-clone12.netlify.app/",
     img: img6,
     url: vd4,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconDiscord
   },
   {
     id: 4,
@@ -97,7 +110,7 @@ const DevelopmentProject = [
     link: "https://gamesstore-angular.netlify.app/",
     icons: [10, 8, 5],
     url: vd5,
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Angular_full_color_logo.svg/1200px-Angular_full_color_logo.svg.png"
+    icon: iconGameStore
   },
   {
     id: 5,
@@ -106,7 +119,7 @@ const DevelopmentProject = [
     link: "https://dashboard-exemples.netlify.app/dashboard",
     img: img7,
     url: vd6,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconInvoice
   },
   {
     id: 6,
@@ -115,7 +128,7 @@ const DevelopmentProject = [
     link: "https://dashboard-exemples.netlify.app/dashboard2",
     img: img8,
     url: vd7,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconStore
   },
   {
     id: 7,
@@ -124,7 +137,7 @@ const DevelopmentProject = [
     link: "https://dashboard-exemples.netlify.app/dashboard3",
     img: img9,
     url: vd8,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconHealth
   },
   {
     id: 1,
@@ -135,7 +148,7 @@ const DevelopmentProject = [
     link: "https://template-travelwebsite.netlify.app/",
     icons: [7, 8],
     url: vd9,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconTravel
   },
   {
     id: 8,
@@ -144,7 +157,7 @@ const DevelopmentProject = [
     link: "https://w-anime.netlify.app/",
     img: img11,
     url: vd10,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconStreaming
   },
   {
     id: 9,
@@ -153,7 +166,7 @@ const DevelopmentProject = [
     link: "https://dashboard-exemples.netlify.app/musicDashboard",
     img: img10,
     url: vd11,
-    icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+    icon: iconMusic
   }
 ];
 

@@ -1,4 +1,6 @@
-import img1 from "./images/3dcarimg.png"
+import iconBlenderIcon from '../../icons/blender-icon.svg';
+import iconCar from '../../icons/projects/car.svg';
+import img1 from "./images/3dcarimg.webp"
 const Animation = [
     { 
       img: "https://cdna.artstation.com/p/assets/images/images/067/540/560/large/true-dark-293760440-180316924372451-3530358735179340964-n.jpg?1695634446",
@@ -7,7 +9,7 @@ const Animation = [
       tags: ["#3D"],
       link: "https://template-travelwebsite.netlify.app/",
       icons: [9],
-         icon: "https://download.blender.org/branding/community/blender_community_badge_white.png"
+         icon: iconBlenderIcon
     },
     { 
       id: 2,
@@ -19,7 +21,7 @@ const Animation = [
       icons: [7, 8, 6, 5],
       img:[ img1 ],
     url:"https://cdn.dribbble.com/userupload/15760882/file/original-bdac76de0787bb531672fe711223b801.mp4",
-      icon: "https://www.shareicon.net/download/2016/07/10/119874_apps.ico"
+      icon: iconCar
     },
   ];
   

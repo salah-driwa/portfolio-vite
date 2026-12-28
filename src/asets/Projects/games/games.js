@@ -1,5 +1,7 @@
-import img1 from "./game 2.jpg";
-import img2 from "./game 1.jpg";
+import iconMemory from '../../icons/projects/memory.svg';
+import iconQuiz from '../../icons/projects/quiz.svg';
+import img1 from "./game 2.webp";
+import img2 from "./game 1.webp";
 import vd1 from "../../../assets/video/Game Matching.mp4"
 import vd2 from "../../../assets/video/game 2.mp4"
 const games = [
@@ -11,7 +13,7 @@ const games = [
     tags: ['#game'],
     link: 'https://memory-game-15.netlify.app',
     icons: [2,7],
-    icon:"https://cdn-icons-png.flaticon.com/512/5930/5930147.png"
+    icon:iconMemory
     ,url:vd1
   },
   {
@@ -22,7 +24,7 @@ const games = [
     tags: ['#game'],
     link: 'https://quiz-game-12.netlify.app',
     icons: [2,7],
-     icon:"https://cdn-icons-png.flaticon.com/512/5930/5930147.png"
+     icon:iconQuiz
      ,url:vd2
   }
 ];

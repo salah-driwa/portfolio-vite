@@ -1,27 +1,30 @@
-import trueDarkFinal from './images/true-dark-final.jpg';
-import trueDarkLeeSin from './images/true-dark-lee-sin-darkstar.jpg';
-import trueDarkFinalCitySwitch from './images/city.jpg'; // Adjust the filenames to match your actual file names
-import spaceStation from './images/spacestation.jpg'; 
-import desertV2 from './images/true-dark-dessert-v2.jpg';
-import desert from './images/true-dark-desert.jpg';
-import godOfWarFanart from './images/true-dark-layer-108.jpg';
-import rakenAndBardFanArt from './images/true-dark-final2k.jpg';
-import arcane1 from './images/arcane/Layer 84.jpg';
-import arcane2 from './images/arcane/Layer 85.jpg';
-import arcane3 from './images/arcane/Layer 86.jpg';
-import arcane4 from './images/arcane/Layer 87.jpg';
-import arcane5 from './images/arcane/Layer 88.jpg';
-import arcane6 from './images/arcane/Layer 89.jpg';
-import arcane7 from './images/arcane/Layer 90.jpg';
-import arcane8 from './images/arcane/Layer 91.jpg';
-import arcane9 from './images/arcane/Layer 91.jpg';
-import arcane10 from './images/arcane/Layer 62layer.jpg';
-import arcane11 from './images/arcane/Layer 63layer.jpg';
-import arcane12 from './images/arcane/Layer 64layer.jpg';
-import arcane13 from './images/arcane/Layer 65layer.jpg';
-import arcane14 from './images/arcane/Layer 66layer.jpg';
-import arcane15 from './images/arcane/Layer 67layer.jpg';
-import arcane16 from './images/arcane/Layer 68layer.jpg';
+import iconAdobePhotoshopIcon from '../../icons/adobe-photoshop-icon.svg';
+import iconRive from '../../icons/projects/rive.svg';
+import iconAdobeIllustratorIcon from '../../icons/adobe-illustrator-icon.svg';
+import trueDarkFinal from './images/true-dark-final.webp';
+import trueDarkLeeSin from './images/true-dark-lee-sin-darkstar.webp';
+import trueDarkFinalCitySwitch from './images/city.webp'; // Adjust the filenames to match your actual file names
+import spaceStation from './images/spacestation.webp'; 
+import desertV2 from './images/true-dark-dessert-v2.webp';
+import desert from './images/true-dark-desert.webp';
+import godOfWarFanart from './images/true-dark-layer-108.webp';
+import rakenAndBardFanArt from './images/true-dark-final2k.webp';
+import arcane1 from './images/arcane/Layer 84.webp';
+import arcane2 from './images/arcane/Layer 85.webp';
+import arcane3 from './images/arcane/Layer 86.webp';
+import arcane4 from './images/arcane/Layer 87.webp';
+import arcane5 from './images/arcane/Layer 88.webp';
+import arcane6 from './images/arcane/Layer 89.webp';
+import arcane7 from './images/arcane/Layer 90.webp';
+import arcane8 from './images/arcane/Layer 91.webp';
+import arcane9 from './images/arcane/Layer 91.webp';
+import arcane10 from './images/arcane/Layer 62layer.webp';
+import arcane11 from './images/arcane/Layer 63layer.webp';
+import arcane12 from './images/arcane/Layer 64layer.webp';
+import arcane13 from './images/arcane/Layer 65layer.webp';
+import arcane14 from './images/arcane/Layer 66layer.webp';
+import arcane15 from './images/arcane/Layer 67layer.webp';
+import arcane16 from './images/arcane/Layer 68layer.webp';
 
 
 const digitalIllustrationProjects = [
@@ -33,7 +36,7 @@ const digitalIllustrationProjects = [
     url: "https://cdn.artstation.com/p/video_sources/001/016/450/aimation-sound-eff.mp4",
     link: "https://www.artstation.com/artwork/NGDVVz",
     icons: [4, 1],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png"
+    icon: iconAdobePhotoshopIcon
   },
   {
     img: trueDarkLeeSin,
@@ -43,7 +46,7 @@ const digitalIllustrationProjects = [
     url: "https://cdn.artstation.com/p/video_sources/000/952/226/lee-sin-darkstar-animation-1.mp4",
     link: "https://www.artstation.com/artwork/ArYazm",
     icons: [4, 1],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png"
+    icon: iconAdobePhotoshopIcon
   },
   {
     img: godOfWarFanart,
@@ -53,7 +56,7 @@ const digitalIllustrationProjects = [
     url: "",
     link: "https://www.artstation.com/artwork/B3D3J4",
     icons: [4],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png"
+    icon: iconAdobePhotoshopIcon
   },
   {
     img: [arcane1, arcane2, arcane3],
@@ -63,7 +66,7 @@ const digitalIllustrationProjects = [
     url: "",
     link: "https://www.artstation.com/artwork/lGNPQG",
     icons: [4],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png",
+    icon: iconAdobePhotoshopIcon,
   },
   {
     img: [arcane4, arcane5, arcane6],
@@ -73,7 +76,7 @@ const digitalIllustrationProjects = [
     url: "",
     link: "https://www.artstation.com/artwork/P6yw0y",
     icons: [4],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png",
+    icon: iconAdobePhotoshopIcon,
   },
   {
     img: [arcane7, arcane8, arcane9],
@@ -83,7 +86,7 @@ const digitalIllustrationProjects = [
     url: "",
     link: "https://www.artstation.com/artwork/wrZWG9",
     icons: [4],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png",
+    icon: iconAdobePhotoshopIcon,
   },
   {
     img: [arcane10, arcane11, arcane12],
@@ -93,7 +96,7 @@ const digitalIllustrationProjects = [
     url: "",
     link: "https://www.artstation.com/artwork/ZlRvY1",
     icons: [4],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png",
+    icon: iconAdobePhotoshopIcon,
   },
   {
     img: [arcane13, arcane14, arcane15,arcane16],
@@ -103,7 +106,7 @@ const digitalIllustrationProjects = [
     url: "",
     link: "https://www.artstation.com/artwork/Ova50e",
     icons: [4],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png",
+    icon: iconAdobePhotoshopIcon,
   },
   {
     img: trueDarkFinalCitySwitch,
@@ -113,7 +116,7 @@ const digitalIllustrationProjects = [
     tags: ['#Illustration'],
     icons: [2, 3],
     url: 'https://cdn.artstation.com/p/video_sources/001/250/718/video-city.mp4',
-    icon: "https://pbs.twimg.com/profile_images/1202426805535141888/SpjwuwB7_400x400.jpg"
+    icon: iconRive
   },
   {
     img: spaceStation,
@@ -123,7 +126,7 @@ const digitalIllustrationProjects = [
     tags: ['#Illustration'],
     icons: [2, 3],
     url: 'https://cdn.artstation.com/p/video_sources/001/267/890/video-1.mp4',
-    icon: "https://pbs.twimg.com/profile_images/1202426805535141888/SpjwuwB7_400x400.jpg"
+    icon: iconRive
   },
   {
     img: [desertV2, desert],
@@ -132,7 +135,7 @@ const digitalIllustrationProjects = [
     link: 'https://www.artstation.com/artwork/yDJ0Rx',
     tags: ['#Illustration'],
     icons: [3],
-    icon: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrfuq_ek1dz9hu5STinduyTCr9holwrdrQ2w&s"
+    icon: iconAdobeIllustratorIcon
   },
 
   {
@@ -142,7 +145,7 @@ const digitalIllustrationProjects = [
     link: 'https://www.artstation.com/artwork/AllmXN',
     tags: ['#splash art'],
     icons: [4],
-    icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png"
+    icon: iconAdobePhotoshopIcon
   }
 ];
 
