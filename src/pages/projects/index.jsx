@@ -5,6 +5,7 @@ import ProjectSection from "../../component/ProjectSection/ProjectSection";
 import digitalIllustrationProjects from "../../asets/Projects/digital  Illustration/digitalIllustrationProjects";
 import Website from '../../asets/Projects/DevelopmentProject/DevelopmentProject';
 import games from '../../asets/Projects/games/games';
+import Software from '../../asets/Projects/Software/Software';
 
 import images2 from '../../asets/Projects/Digital Painting/Splashart_images';
 import Logos from '../../asets/Projects/Graphic Design/GraphicDesignProjects';
@@ -57,6 +58,7 @@ const Index = () => {
             images2={images2}
             Logos={Logos}
             Website={Website}
+            Software={Software}
             games={games}
             Animation={Animation}
           />

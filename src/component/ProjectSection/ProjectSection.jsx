@@ -1,6 +1,6 @@
 // ProjectSection.js
 import { useSearchParams } from 'react-router-dom';
-import { MdWeb, MdDraw } from 'react-icons/md';
+import { MdWeb, MdDraw, MdDesktopWindows } from 'react-icons/md';
 import { FaGamepad } from 'react-icons/fa';
 import { LuPenTool } from 'react-icons/lu';
 import { BiSolidCube } from 'react-icons/bi';
@@ -14,6 +14,7 @@ import Carousel from './Carousel';
 
 const tabs = [
   { name: 'Website', icon: <MdWeb size={24} /> },
+  { name: 'Software', icon: <MdDesktopWindows size={24} /> },
   { name: 'Games', icon: <FaGamepad size={24} /> },
   { name: 'Illustration', icon: <MdDraw size={24} /> },
 
@@ -22,7 +23,7 @@ const tabs = [
 ];
 
 // eslint-disable-next-line react/prop-types
-function ProjectSection({digitalIllustration, images2, Logos, Website, games,Animation}) {
+function ProjectSection({digitalIllustration, images2, Logos, Website, Software, games,Animation}) {
   const [searchParams, setSearchParams] = useSearchParams();
   const activeTab = searchParams.get('tab') || 'Website';
 
@@ -50,7 +51,8 @@ function ProjectSection({digitalIllustration, images2, Logos, Website, games,Ani
       {/* Render Content Based on Active Tab */}
       <div className="">
       {activeTab === 'Website' && <Carousel datas={Website} text="Website" />}
-      {activeTab === 'Games' && <Carousel datas={games} text="Games" />}
+      {activeTab === 'Software' && <Carousel datas={Software} text="Software" />}
+      {activeTab === 'Games' &&<Carousel datas={games} text="Games" />}
       {activeTab === 'Illustration' && <Carousel datas={digitalIllustration} text="Illustration" />}
       {activeTab === 'Splashart' && <Carousel datas={images2} text="Splashart" />}
       {activeTab === 'Design' && <Carousel datas={Logos} text="Design" />}
