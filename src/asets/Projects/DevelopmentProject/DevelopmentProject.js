@@ -40,79 +40,6 @@ import vd12 from "../../../assets/video/interactive form with rive.mp4"
 import vd13 from "../../../assets/video/Shoes-site.mp4"
 const DevelopmentProject = [
   {
-    id: 10,
-    title: "League of Legends Champions List",
-    description: "A sleek dashboard for managing and discovering music, with playlists and user preferences integrated.",
-    link: "https://leagueoflegend-client.netlify.app",
-    img: img4,
-    icon: iconChampions,
-    url: vd1,
-  },
-  {
-    id: 11,
-    title: "Interactive Character",
-    description: "Transforming ordinary interactions into extraordinary experiences with Rive animations.",
-    link: "https://truedarkanimations.netlify.app",
-    img: img12,
-    icon: iconCharacter,
-    url: vd12,
-  },
-  {
-    id: 2,
-    title: "3D Car Shop",
-    description: "Explore a cutting-edge 3D car shop powered by Three.js, offering an immersive experience where you can view, customize, and interact with vehicles in real-time 3D. Perfect for showcasing modern car designs and enhancing user engagement.",
-    tags: ["#React"],
-    link: "https://3dcarshop.netlify.app/",
-    icons: [7, 8, 6, 5],
-    img: [img5],
-    url: vd2,
-    icon: iconCar
-  },
-  {
-    id: 20,
-    img: img14,
-    title: "Shoes Shop",
-    description:
-      "An engaging hero banner featuring a dynamic slider that showcases trending footwear collections with smooth animations and an interactive design.",
-    tags: ["#React"],
-    link: "https://shoeswebsitehb.netlify.app/",
-    icons: [7, 8, 6, 5],
-    url: vd13,
-    icon: iconShoes
-  },
-  
-  {
-    id: 3,
-    img: img2,
-    title: "Netflix Clone",
-    description: "A video streaming platform mimicking Netflix, featuring custom APIs, dynamic content, and Firebase authentication.",
-    tags: ["#React"],
-    link: "https://cinemaplus1.netlify.app/",
-    icons: [7, 8, 6, 5],
-    url: vd3,
-    icon: iconNetflix
-  },
-  {
-    id: 7,
-    title: "Discord Clone",
-    description: "A clone of the popular messaging platform, Discord, replicating core features like server-based chat.",
-    link: "https://discord-clone12.netlify.app/",
-    img: img6,
-    url: vd4,
-    icon: iconDiscord
-  },
-  {
-    id: 4,
-    img: [img3],
-    title: "Game Store",
-    description: "An eCommerce store dedicated to games, using Angular and Firebase for product management and user authentication.",
-    tags: ["#Angular"],
-    link: "https://gamesstore-angular.netlify.app/",
-    icons: [10, 8, 5],
-    url: vd5,
-    icon: iconGameStore
-  },
-  {
     id: 5,
     title: "Invoice Management Dashboard",
     description: "A dashboard designed to manage invoices efficiently with intuitive graphs and reports.",
@@ -140,6 +67,15 @@ const DevelopmentProject = [
     icon: iconHealth
   },
   {
+    id: 9,
+    title: "Music Streaming Web Dashboard",
+    description: "A sleek dashboard for managing and discovering music, with playlists and user preferences integrated.",
+    link: "https://dashboard-exemples.netlify.app/musicDashboard",
+    img: img10,
+    url: vd11,
+    icon: iconMusic
+  },
+  {
     id: 1,
     img: img1,
     title: "Travel Site",
@@ -151,6 +87,58 @@ const DevelopmentProject = [
     icon: iconTravel
   },
   {
+    id: 2,
+    title: "3D Car Shop",
+    description: "Explore a cutting-edge 3D car shop powered by Three.js, offering an immersive experience where you can view, customize, and interact with vehicles in real-time 3D. Perfect for showcasing modern car designs and enhancing user engagement.",
+    tags: ["#React"],
+    link: "https://3dcarshop.netlify.app/",
+    icons: [7, 8, 6, 5],
+    img: [img5],
+    url: vd2,
+    icon: iconCar
+  },
+  {
+    id: 20,
+    img: img14,
+    title: "Shoes Shop",
+    description:
+      "An engaging hero banner featuring a dynamic slider that showcases trending footwear collections with smooth animations and an interactive design.",
+    tags: ["#React"],
+    link: "https://shoeswebsitehb.netlify.app/",
+    icons: [7, 8, 6, 5],
+    url: vd13,
+    icon: iconShoes
+  },
+  {
+    id: 11,
+    title: "Interactive Character",
+    description: "Transforming ordinary interactions into extraordinary experiences with Rive animations.",
+    link: "https://truedarkanimations.netlify.app",
+    img: img12,
+    icon: iconCharacter,
+    url: vd12,
+  },
+  {
+    id: 4,
+    img: [img3],
+    title: "Game Store",
+    description: "An eCommerce store dedicated to games, using Angular and Firebase for product management and user authentication.",
+    tags: ["#Angular"],
+    link: "https://gamesstore-angular.netlify.app/",
+    icons: [10, 8, 5],
+    url: vd5,
+    icon: iconGameStore
+  },
+  {
+    id: 10,
+    title: "League of Legends Champions List",
+    description: "A sleek dashboard for managing and discovering music, with playlists and user preferences integrated.",
+    link: "https://leagueoflegend-client.netlify.app",
+    img: img4,
+    icon: iconChampions,
+    url: vd1,
+  },
+  {
     id: 8,
     title: "Streaming Platform",
     description: "A streaming website built for anime lovers, featuring sections like 'Continue Watching' and trending shows.",
@@ -160,13 +148,24 @@ const DevelopmentProject = [
     icon: iconStreaming
   },
   {
-    id: 9,
-    title: "Music Streaming Web Dashboard",
-    description: "A sleek dashboard for managing and discovering music, with playlists and user preferences integrated.",
-    link: "https://dashboard-exemples.netlify.app/musicDashboard",
-    img: img10,
-    url: vd11,
-    icon: iconMusic
+    id: 3,
+    img: img2,
+    title: "Netflix Clone",
+    description: "A video streaming platform mimicking Netflix, featuring custom APIs, dynamic content, and Firebase authentication.",
+    tags: ["#React"],
+    link: "https://cinemaplus1.netlify.app/",
+    icons: [7, 8, 6, 5],
+    url: vd3,
+    icon: iconNetflix
+  },
+  {
+    id: 7,
+    title: "Discord Clone",
+    description: "A clone of the popular messaging platform, Discord, replicating core features like server-based chat.",
+    link: "https://discord-clone12.netlify.app/",
+    img: img6,
+    url: vd4,
+    icon: iconDiscord
   }
 ];
 
