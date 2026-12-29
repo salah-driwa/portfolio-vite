@@ -26,13 +26,13 @@ const SkillSection = () => {
                  <div className='flex  sm:flex-row  flex-col  justify-evenly '>
                     <div className='sm:hidden block'>
                  <h1 className=" text-left text-secondary font-bold  font-clash-display  text-3xl uppercase sm:pt-10 ">frontend</h1>
-                <p  className=' text-left text-secondary font-normal  text-base  font-small-display leading-relaxed    p-3  sm:text-xl'>I enjoy working with front-end technologies, especially React, Next.js,framer motion Tailwind CSS, and Bootstrap.</p>
+                <p  className=' text-left text-secondary font-normal  text-base  font-small-display leading-relaxed    p-3  sm:text-xl'>I enjoy working with front-end technologies, especially React, Angular, TypeScript, Next.js, Framer Motion, Tailwind CSS, and Bootstrap.</p>
                 </div>
                  <Rive  stateMachine={'State Machine 1'} artboard={'frontend'} height={'300px'} />
                  <div className='hidden sm:block'>
                             <h1 className=" text-left text-secondary font-bold  font-clash-display - text-3xl uppercase sm:pt-10 ">frontend</h1>
-                            <p  className=' text-left text-secondary font-normal  font-small-display - text-base leading-relaxed    pt-3  sm:text-xl'>I enjoy working with front-end technologies, especially React, Next.js,framer motion Tailwind CSS, and Bootstrap.</p>
-                        </div>  
+                            <p  className=' text-left text-secondary font-normal  font-small-display - text-base leading-relaxed    pt-3  sm:text-xl'>I enjoy working with front-end technologies, especially React, Angular, TypeScript, Next.js, Framer Motion, Tailwind CSS, and Bootstrap.</p>
+                        </div>
                     
                     </div>
                  </Section>
@@ -41,9 +41,9 @@ const SkillSection = () => {
                  <div className='flex sm:flex-row  flex-col   justify-evenly  mt-12'>
                  <div className=''>
                             <h1 className=" text-left text-secondary font-bold   font-clash-display text-3xl uppercase sm:pt-10">backend</h1>
-                            <p  className=' text-left text-secondary font-normal  font-small-display text-base leading-relaxed    pt-3  sm:text-xl'>  
+                            <p  className=' text-left text-secondary font-normal  font-small-display text-base leading-relaxed    pt-3  sm:text-xl'>
                              I have experience in backend development using technologies such
-                              as MongoDB, PHP, MySQL, and API integrations such as sanity
+                              as Node.js, Express.js, Python, MongoDB, PHP, MySQL, and API integrations such as sanity
                             </p>
                         </div>  
                      <Rive  stateMachine={'State Machine 1'} artboard={'backend'} height={'300px'} />
