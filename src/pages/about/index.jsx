@@ -24,6 +24,16 @@ function Index() {
         solutions to elevate your brand.
       </h1>
 
+      <div className="flex justify-center">
+        <a
+          href="/Salah_Driwa_CV.pdf"
+          download
+          className="rounded-full border-2 border-current px-6 py-2 text-primary font-semibold font-small-display hover:opacity-80 transition-opacity"
+        >
+          Download CV
+        </a>
+      </div>
+
       <h1 className="text-center font-clash-display text-secondary  text-3xl uppercase pb-10 pt-5">
         Click to Interact
       </h1>

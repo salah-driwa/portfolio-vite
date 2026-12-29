@@ -14,13 +14,13 @@ const skills = [
   {
     name: 'Frontend Development',
     description:
-      'Enjoy working with React, Next.js, Framer Motion, and Tailwind CSS.',
+      'Enjoy working with React, Angular, TypeScript, Next.js, Framer Motion, and Tailwind CSS.',
     icon: <FaReact size={40} className="text-primary" />,
   },
   {
     name: 'Backend Development',
     description:
-      'Experienced in MongoDB, PHP, MySQL, and API integrations like Sanity.',
+      'Experienced in Node.js, Express.js, Python, MongoDB, PHP, MySQL, and API integrations like Sanity.',
     icon: <FaNodeJs  size={40} className="text-primary" />,
   },
 ];
