@@ -2,12 +2,13 @@
 import { useEffect, useState } from "react";
 import { FaArrowLeft, FaArrowRight, FaPlay } from "react-icons/fa";
 import ReactPlayer from "react-player"; 
-import { motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 
 const VideoImageCard = ({ videoUrl, imageUrl, link, title, description, icon }) => {
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
+  const [showTip, setShowTip] = useState(false);
   const [imageIndex, setImageIndex] = useState(0);
   const [isVideoLoading, setIsVideoLoading] = useState(true);  // State for video loading
 
@@ -199,7 +200,14 @@ const VideoImageCard = ({ videoUrl, imageUrl, link, title, description, icon }) 
       </div>
       <div className="flex h-20 gap-4 sm:justify-start sm:items-start sm:align-top w-10/12 mx-auto justify-center align-middle items-center max-w-96 sm:mt-3">
         <img src={icon} alt="" className="size-12 object-contain my-auto bg-white rounded-2xl" />
-        <div className="flex flex-col items-start justify-start align-top relative w-9/12">
+        <div
+          className="flex flex-col items-start justify-start align-top relative w-9/12 outline-none"
+          tabIndex={0}
+          onMouseEnter={() => setShowTip(true)}
+          onMouseLeave={() => setShowTip(false)}
+          onFocus={() => setShowTip(true)}
+          onBlur={() => setShowTip(false)}
+        >
           {/* Title */}
           <h1 className="text-left text-primary font-medium text-nowrap  font-clash-display text-lg mt-2 truncate w-full overflow-hidden" style={{ whiteSpace: "nowrap" }}>
             {title}
@@ -210,12 +218,22 @@ const VideoImageCard = ({ videoUrl, imageUrl, link, title, description, icon }) 
             {description}
           </h1>
 
-          {/* Popup */}
-          {isHovered && (
-            <div className="absolute left-0 font-small-display top-full mt-2 bg-black/80 text-white p-3 rounded-lg shadow-lg z-[200] w-72">
-              <p className="text-sm font-mono font-thin">{description}</p>
-            </div>
-          )}
+          {/* Full description, above the text it belongs to */}
+          <AnimatePresence>
+            {showTip && (
+              <motion.div
+                role="tooltip"
+                initial={{ opacity: 0, y: 10, scale: 0.94 }}
+                animate={{ opacity: 1, y: 0, scale: 1, transition: { type: "spring", stiffness: 420, damping: 28, delay: 0.12 } }}
+                exit={{ opacity: 0, y: 6, scale: 0.97, transition: { duration: 0.14 } }}
+                style={{ transformOrigin: "bottom left" }}
+                className="pointer-events-none absolute -left-2 bottom-full z-[200] mb-2 w-72 rounded-xl border border-white/10 bg-neutral-900/95 px-4 py-3 text-left text-white shadow-2xl backdrop-blur"
+              >
+                <p className="font-small-display text-sm leading-relaxed">{description}</p>
+                <span className="absolute -bottom-1.5 left-8 h-3 w-3 rotate-45 border-b border-r border-white/10 bg-neutral-900" />
+              </motion.div>
+            )}
+          </AnimatePresence>
         </div>
       </div>
     </div>
