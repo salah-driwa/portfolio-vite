@@ -1,5 +1,5 @@
 /* eslint-disable react/prop-types */
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { FaArrowLeft, FaArrowRight, FaPlay } from "react-icons/fa";
 import ReactPlayer from "react-player"; 
 import { AnimatePresence, motion } from "framer-motion";
@@ -36,22 +36,33 @@ const VideoImageCard = ({ videoUrl, imageUrl, link, title, description, icon }) 
     setImageIndex(index);
   };
 
-    // Preload images
+    // Preload only the next image (not every image of every card)
     useEffect(() => {
-      if (Array.isArray(imageUrl)) {
-        imageUrl.forEach((src) => {
-          const img = new Image();
-          img.src = src; // Preload image
-        });
+      if (Array.isArray(imageUrl) && imageUrl.length > 1) {
+        const img = new Image();
+        img.src = imageUrl[(imageIndex + 1) % imageUrl.length];
       }
-    }, [imageUrl]);
+    }, [imageUrl, imageIndex]);
+  // Warm the browser cache with the video once the card is visible, so hover starts instantly
+  const cardRef = useRef(null);
+  useEffect(() => {
+    if (!videoUrl || !cardRef.current || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        fetch(videoUrl).catch(() => {});
+        io.disconnect();
+      }
+    }, { rootMargin: "200px" });
+    io.observe(cardRef.current);
+    return () => io.disconnect();
+  }, [videoUrl]);
   // Handle video loading state
   const handleVideoReady = () => {
     setIsVideoLoading(false);  // Video is ready, hide the spinner
   };
 
   return (
-    <div onMouseEnter={() => setIsHovered(true)} onMouseLeave={() => setIsHovered(false)}>
+    <div ref={cardRef} onMouseEnter={() => { setIsHovered(true); setIsVideoLoading(true); }} onMouseLeave={() => setIsHovered(false)}>
       <div className="relative mx-auto">
         <a href={link} target="_blank" rel="noreferrer" className="block min-w-80">
           <div
@@ -109,7 +120,7 @@ const VideoImageCard = ({ videoUrl, imageUrl, link, title, description, icon }) 
                 />
                 {/* Show spinner when video is loading */}
                 {isVideoLoading && (
-                  <div className="absolute inset-0 flex items-center justify-center bg-black/50 rounded-xl">
+                  <div className="absolute inset-0 flex items-center justify-center bg-black/50 rounded-xl" style={{ backgroundImage: `url(${Array.isArray(imageUrl) ? imageUrl[0] : imageUrl})`, backgroundSize: "cover" }}>
                     <div className="animate-spin rounded-full border-t-2 border-blue-500 w-12 h-12"></div>
                   </div>
                 )}
